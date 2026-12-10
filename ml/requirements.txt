@@ -1,0 +1,9 @@
+# ML training / evaluation (Python 3.12). Install PyTorch first for your CUDA version:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# (Kaggle and Colab already ship CUDA PyTorch: skip that line there.)
+torch>=2.5
+torchvision>=0.20
+numpy>=1.26
+opencv-python-headless>=4.10
+ultralytics>=8.4   # YOLO26 detector + ByteTrack (build_sequences --source detector, evaluate_pipeline)
+pytest>=8
